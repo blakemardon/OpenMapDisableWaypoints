@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: OpenMap - Disable Waypoints
+## Notes: Disables OpenMap waypoint rendering and waypoint controls while leaving Blizzard and other addons in control.
+## Author: OpenMap compatibility addon
+## Version: 1.0.0
+## RequiredDeps: OpenMap
+
+OpenMapDisableWaypoints.lua
